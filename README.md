@@ -6,6 +6,7 @@ dni list:
 ------------------
 fandom list:
 - mostly the osc yeah ik im soooo boring/sarc
+- the ghost and molly mcgee,,,,
 -------------------
 random stuff 2 know if ur from pt
 - feel free 2 int even if im on ⛔️ (talking w/ the oomfs) im always xtra chatty 👀
@@ -14,3 +15,9 @@ random stuff 2 know if ur from pt
 -------------------
 thats all tbh bye
 p.s if ur sean or any of my oomfs,,,, ily/p
+
+-------------------
+
+NEW THING READ THIS PLS!!!
+
+i yume myself w/ scratch from the ghost and molly mcgee if anyone reading/interacting w/ me is uncomfortable w/ this kindly dni and or block me 🥹✌️
