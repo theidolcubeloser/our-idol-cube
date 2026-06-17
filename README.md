@@ -1,13 +1,25 @@
 
-hi as u may remember im angel,,, but yall can now call me loser!
+hi as u may remember im lucas (wow name change how crazy!)
 ------------------
 dni list: 
 - normal dni stuff
 ------------------
 fandom list:
-- mostly the osc yeah ik im soooo boring/sarc
-- the ghost and molly mcgee,,,,
-- aqua teen hunger force,,,
+- osc
+- bojack horseman 
+- 12 oz mouse
+- cookie run: ovenbreak
+- smiling friends 
+- the amazing digital circus 
+- fosters home for imaginary friends
+- squidbillies
+- moral orel
+- the ghost and molly mcgee
+- aqua teen hunger force
+- fnaf
+- dog man
+- mario
+- cookie run: kingdom
 -------------------
 random stuff 2 know if ur from pt
 - feel free 2 int even if im on ⛔️ (talking w/ the oomfs) im always xtra chatty 👀
@@ -15,16 +27,9 @@ random stuff 2 know if ur from pt
 - mostly use laptop pt and my be offtab on my phone, but when im on my phone im less likely going offtab,
 -------------------
 thats all tbh bye
-p.s if ur sean or any of my oomfs,,,, ily/p
+p.s if ur ron or any of my oomfs,,,, ily/p
 
 -------------------
-
-NEW THING READ THIS PLS!!!
-
-i yume myself w/ scratch from the ghost and molly mcgee if anyone reading/interacting w/ me is uncomfortable w/ this kindly dni and or block me 🥹✌️
-
----------------------
-
-NEWER THING PLS READ TOO 
-
-yo, hi its me angel, yk how i said i yumeship w/ scratch from tgamm,,,, well i also kinda sorta yumeship myself w/ master shake from athf,,,, yeah :/
+pssst, hey, this got updated yet again bcz ive changed alot,
+im still a yumeshipper but my main f/o's are: eight (xfohv), jack (ii), and bookcasey (ii),,, ok, eight yumes dni except for one person,
+jack and bookcasey doubles int pls 😿😿😿😿
