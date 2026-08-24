@@ -33,3 +33,6 @@ p.s if ur ron or any of my oomfs,,,, ily/p
 pssst, hey, this got updated yet again bcz ive changed alot,
 im still a yumeshipper but my main f/o's are: eight (xfohv), jack (ii), and bookcasey (ii),,, ok, eight yumes dni except for one person,
 jack and bookcasey doubles int pls 😿😿😿😿
+_________________________
+
+yo, hi, its me lucas, i changed f/o’s yet again now im a hypersharing rayman yume doubles pls int okok, ok bye
